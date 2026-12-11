@@ -49,6 +49,8 @@ TARGETS = [
 	'alfi',
 	'barycentric',
 	'hermite',
+	'moving_average',
+	'exponential_moving_average',
 ]
 
 
